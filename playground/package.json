@@ -21,7 +21,7 @@
   "license": "MIT",
   "dependencies": {
     "bulma": "^1.0.4",
-    "codemirror": "^5.65.8",
+    "codemirror": "^6.0.0",
     "devicon": "^2.17.0",
     "ismobilejs": "^1.1.1",
     "pako": "^2.1.0"
